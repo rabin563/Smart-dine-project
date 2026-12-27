@@ -1,0 +1,12 @@
+django
+django-rest-framework
+django-cors-headers
+djangorestframework-simplejwt
+mysqlclient
+python-dotenv
+pandas
+scikit-learn
+numpy
+cloudinary
+django-cloudinary-storage
+Pillow

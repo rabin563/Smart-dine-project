@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+**/venv/
+.env
+**/.env
+*.sqlite3
+
+# React / Node
+node_modules/
+**/node_modules/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
